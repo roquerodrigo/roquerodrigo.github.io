@@ -46,5 +46,7 @@ Python script. See `README.md` for the build commands.
 - Site copy is Brazilian Portuguese (English only in `cv/cv-en.tex` and the
   "Resume (EN)" link); code, identifiers and commit messages are English.
 - Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`, `ci:`).
-- CI lives in `.github/workflows/`; `auto-assign.yml` delegates to the shared
-  `roquerodrigo/workflows` repo. There is no lint or test job.
+- CI lives in `.github/workflows/`; `auto-assign.yml` and `commit-lint.yml`
+  delegate to the shared `roquerodrigo/workflows` repo. `commit-lint.yml` fails a
+  pull request if any of its commits is not a Conventional Commit. There is no
+  code lint or test job.
