@@ -9,8 +9,8 @@
       "registry": "github-releases",
       "name": "roquerodrigo/ha-ttlock-ble"
     },
-    "stars": 43,
-    "downloads": 4721
+    "stars": 45,
+    "downloads": 4905
   },
   {
     "repository": "roquerodrigo/ha-xiaomi-vacuum",
@@ -22,8 +22,8 @@
       "registry": "github-releases",
       "name": "roquerodrigo/ha-xiaomi-vacuum"
     },
-    "stars": 22,
-    "downloads": 7353
+    "stars": 23,
+    "downloads": 8310
   },
   {
     "repository": "roquerodrigo/tplink-deco-api",
@@ -36,7 +36,7 @@
       "name": "tplink-deco-api"
     },
     "stars": 16,
-    "downloads": 15906
+    "downloads": 17307
   },
   {
     "repository": "roquerodrigo/ha-neakasa-litterbox",
@@ -49,7 +49,7 @@
       "name": "roquerodrigo/ha-neakasa-litterbox"
     },
     "stars": 11,
-    "downloads": 2577
+    "downloads": 2742
   },
   {
     "repository": "roquerodrigo/fitdays-api",
@@ -61,8 +61,8 @@
       "registry": "npm",
       "name": "fitdays-api"
     },
-    "stars": 7,
-    "downloads": 3035
+    "stars": 8,
+    "downloads": 3352
   },
   {
     "repository": "roquerodrigo/neakasa-litterbox-sdk",
@@ -75,7 +75,7 @@
       "name": "neakasa-litterbox-sdk"
     },
     "stars": 5,
-    "downloads": 16088
+    "downloads": 17428
   },
   {
     "repository": "roquerodrigo/ha-metro-sp",
@@ -88,7 +88,7 @@
       "name": "roquerodrigo/ha-metro-sp"
     },
     "stars": 3,
-    "downloads": 36
+    "downloads": 40
   },
   {
     "repository": "roquerodrigo/ha-integration-blueprint",
